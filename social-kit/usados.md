@@ -19,10 +19,16 @@ ManyChat activo: RIVAL (desde 2026-11-18; apunta a una sola publicación, la cam
 | 2026-11-25 | Guion humor (Notion) | Cuando el rival dice "somos tranquis" |
 | 2026-11-27 | Historia | Llegó Prime fc (nuevo equipo de Villa Soldati) |
 | 2026-11-27 | Carrusel (TikTok + feed IG/FB) | Las 5 excusas del que falta (humor) |
+| 2026-11-30 | Historia | Llegó Los 12 discipulos (nuevo equipo de Palermo) |
+| 2026-12-01 | Carrusel (TikTok + feed IG/FB) | Tu equipo se desarma si… (humor: 4 señales: grupo en silencio, la cancha la pagás vos, el asado con más confirmados, siempre falta uno) · ManyChat RIVAL |
+| 2026-12-02 | Historia (pregunta) | ¿Qué es lo peor de organizar el partido? Respondenos por mensaje |
+| 2026-12-02 | Guion humor (Notion) | La semana del que organiza el fulbito |
+| 2026-12-04 | Historia | Tu equipo arranca con 1200 (ranking) |
+| 2026-12-04 | Carrusel (TikTok + feed IG/FB) | ¿Sin rival para el finde? (función: desafiar en 3 pasos + contrapropuesta) |
 
 # Equipos ya presentados en Instagram
 
-Nacional, Fabo FC, Old boys, Team Gonza, Atlético Vineiro, LP12, Correntinos F.C, Il capo rejunte, Combinada fc, Nolodejan Fc, CAPLA FC, Muchachos FC, LAF, Manzanares Team, Fulbito Colegiales FC, Los amigos del men, La Ranchada 2.0, Inferno FC, Los copos FC, Pisala fc, La Pepe, Villa Celina City, Fútbol Desde Adentro, Supernova, América Resiste, Leon Cancino FC, Zalo Barber FC, Falta Uno F.C, Atlético Medea club Buenos Aires, LA NUEVA de Guernica, Norzayz, Prime fc.
+Nacional, Fabo FC, Old boys, Team Gonza, Atlético Vineiro, LP12, Correntinos F.C, Il capo rejunte, Combinada fc, Nolodejan Fc, CAPLA FC, Muchachos FC, LAF, Manzanares Team, Fulbito Colegiales FC, Los amigos del men, La Ranchada 2.0, Inferno FC, Los copos FC, Pisala fc, La Pepe, Villa Celina City, Fútbol Desde Adentro, Supernova, América Resiste, Leon Cancino FC, Zalo Barber FC, Falta Uno F.C, Atlético Medea club Buenos Aires, LA NUEVA de Guernica, Norzayz, Prime fc, Los 12 discipulos.
 (Revisar también la tabla de Notion "Se Juega · Publicaciones" por si se presentaron otros.)
 
 # Partidos ya publicados
