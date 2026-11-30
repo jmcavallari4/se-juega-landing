@@ -24,3 +24,27 @@ Para la rutina de contenido:
 - Hacer más: piezas con equipos reales etiquetados (nuevos equipos, equipo de la semana, tu zona con escudos) y pedirles a esos equipos que la compartan.
 - Hacer menos: carruseles que explican funciones (ELO/puntos) como pieza de feed; si se usan, que sea con un caso real (resultado y cómo se movió la tabla), no en abstracto.
 - Probar: un carrusel con pedido explícito de compartir ("mandáselo al capitán de tu equipo") para generar el primer compartido medible.
+
+## 2026-11-30 (semana 23 al 29 de noviembre; ventana de 4 semanas: 02/11 al 29/11)
+
+Muestra: Instagram 5 carruseles + 1 reel en 4 semanas; Facebook 5 publicaciones; TikTok sigue sin datos en Metricool (0 videos registrados, 12 seguidores clavados). Ninguna red llega a 15 publicaciones: **la muestra no alcanza para concluir**, son señales.
+
+Instagram (mediana de alcance de las 6 piezas: 63):
+- Mejor: "Se suman 6 equipos nuevos / ya son 30" (16/11): alcance 86 (1,4x), 277 vistas, 8 me gusta. Sigue siendo la que más rinde, y siguió sumando alcance en la semana (76 → 86).
+- 2.º: humor "4 tipos de jugador en todo F5" (17/11): alcance 74 (1,2x), 236 vistas, 3 me gusta.
+- Reel "Se jugó el primer partido" (09/11): alcance 71 (1,1x), 161 vistas, 36,5 % de tasa de visualización, 63,5 % de salteo, 8,3 s promedio.
+- Funciones ELO (20/11): alcance 55 (0,9x), 160 vistas, 1 me gusta.
+- Funciones "¿Y si el rival carga que ganó él?" + "Comentá RIVAL" (24/11): alcance 54 (0,9x), 182 vistas, 4 me gusta. Mejor interacción que la otra de funciones, pero igual bajo la mediana.
+- Peor: humor "Las 5 excusas del que falta al partido" (27/11): alcance 34 (0,5x), 120 vistas, 0 me gusta, 0 comentarios pese a pedir "etiquetá".
+- Compartidos: 0 o sin dato en las 6. Seguidores atribuidos a publicaciones: 0 en las 6. Ninguna pasó 1,5x.
+- Seguidores IG: 389 → 426 en la semana (≈ +34 ganados, 1 perdido; pico de +19 el 25/11, día de 95 de alcance de cuenta). Las publicaciones no muestran seguidores atribuidos: el crecimiento viene de la actividad de la cuenta (seguir/comentar, RIVAL/ManyChat), no del feed.
+- Lectura: el problema sigue siendo de **gancho/distribución**, no de perfil: el perfil convierte (+37 en la semana) cuando llega gente, pero el feed no llega a nadie nuevo. Las dos piezas de esta semana quedaron bajo la mediana; la de humor genérico fue la peor de las 4 semanas.
+
+Facebook: 5 publicaciones con alcance 0-1 y 1 seguidor. No distribuye; no medir contenido ahí.
+
+TikTok: sin datos desde el 9/11. Revisar en Metricool si la cuenta está conectada (o si los carruseles de foto se están publicando) antes de seguir programando ahí a ciegas.
+
+Para la rutina de contenido:
+- Hacer más: piezas con equipos reales y escudos (nuevos equipos, resultado de un partido real). Hay material nuevo: Supernova le ganó a Falta Uno F.C (Supernova 1184 → 1201, Falta Uno 1200 → 1183) y se sumó Los 12 discípulos (Palermo, 3.er equipo del barrio).
+- Hacer menos: humor genérico sin equipos reales ("excusas", listas de tipos de jugador): el último rindió 0,5x y 0 interacciones. Si se hace humor, que nombre una zona o un caso real.
+- Probar: el "Comentá RIVAL" generó la mejor interacción de las de funciones (4 me gusta); repetirlo en una pieza de equipos reales para ver si suma compartidos.
