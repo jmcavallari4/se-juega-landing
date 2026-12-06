@@ -25,10 +25,17 @@ ManyChat activo: RIVAL (desde 2026-11-18; apunta a una sola publicación, la cam
 | 2026-12-02 | Guion humor (Notion) | La semana del que organiza el fulbito |
 | 2026-12-04 | Historia | Tu equipo arranca con 1200 (ranking) |
 | 2026-12-04 | Carrusel (TikTok + feed IG/FB) | ¿Sin rival para el finde? (función: desafiar en 3 pasos + contrapropuesta) |
+| 2026-12-07 | Historia | Ya somos 34 equipos (mirá si hay de tu barrio) |
+| 2026-12-07 | Novedades (feed IG/FB) | Nuevos equipos: Martín fierro (Boedo), Merluza FC (Olivos, Vicente López) |
+| 2026-12-08 | Carrusel (TikTok + feed IG/FB) | El rival impuntual ya tiene nota (función: reputación, 1 a 5 estrellas, se ve en la tabla, el sancionado no se venga) · ManyChat RIVAL |
+| 2026-12-09 | Historia (pregunta) | ¿En qué barrio juegan? Respondenos por mensaje |
+| 2026-12-09 | Guion humor (Notion) | Cuando alguien dice «el que hace el gol gana» |
+| 2026-12-11 | Historia | El empate suma (ranking) |
+| 2026-12-11 | Carrusel (TikTok + feed IG/FB) | ¿Arquero fijo o rotativo? (debate: fijo, rotativo por tiempo, gol y cambia, el último que llega) |
 
 # Equipos ya presentados en Instagram
 
-Nacional, Fabo FC, Old boys, Team Gonza, Atlético Vineiro, LP12, Correntinos F.C, Il capo rejunte, Combinada fc, Nolodejan Fc, CAPLA FC, Muchachos FC, LAF, Manzanares Team, Fulbito Colegiales FC, Los amigos del men, La Ranchada 2.0, Inferno FC, Los copos FC, Pisala fc, La Pepe, Villa Celina City, Fútbol Desde Adentro, Supernova, América Resiste, Leon Cancino FC, Zalo Barber FC, Falta Uno F.C, Atlético Medea club Buenos Aires, LA NUEVA de Guernica, Norzayz, Prime fc, Los 12 discipulos.
+Nacional, Fabo FC, Old boys, Team Gonza, Atlético Vineiro, LP12, Correntinos F.C, Il capo rejunte, Combinada fc, Nolodejan Fc, CAPLA FC, Muchachos FC, LAF, Manzanares Team, Fulbito Colegiales FC, Los amigos del men, La Ranchada 2.0, Inferno FC, Los copos FC, Pisala fc, La Pepe, Villa Celina City, Fútbol Desde Adentro, Supernova, América Resiste, Leon Cancino FC, Zalo Barber FC, Falta Uno F.C, Atlético Medea club Buenos Aires, LA NUEVA de Guernica, Norzayz, Prime fc, Los 12 discipulos, Martín fierro, Merluza FC.
 (Revisar también la tabla de Notion "Se Juega · Publicaciones" por si se presentaron otros.)
 
 # Partidos ya publicados
