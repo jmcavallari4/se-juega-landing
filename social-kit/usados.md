@@ -20,11 +20,11 @@ ManyChat activo: RIVAL (desde 2026-11-18; apunta a una sola publicación, la cam
 | 2026-11-27 | Historia | Llegó Prime fc (nuevo equipo de Villa Soldati) |
 | 2026-11-27 | Carrusel (TikTok + feed IG/FB) | Las 5 excusas del que falta (humor) |
 | 2026-11-30 | Historia | Llegó Los 12 discipulos (nuevo equipo de Palermo) |
-| 2026-12-01 | Carrusel (TikTok + feed IG/FB) | Tu equipo se desarma si… (humor: 4 señales: grupo en silencio, la cancha la pagás vos, el asado con más confirmados, siempre falta uno) · ManyChat RIVAL |
-| 2026-12-02 | Historia (pregunta) | ¿Qué es lo peor de organizar el partido? Respondenos por mensaje |
+| 2026-12-09 | Carrusel (TikTok + feed IG/FB) | Tu equipo se desarma si… (humor: 4 señales: grupo en silencio, la cancha la pagás vos, el asado con más confirmados, siempre falta uno) · sin RIVAL (reprogramado: salía 01/12 y quedó en borrador) |
+| 2026-12-12 | Historia (pregunta) | ¿Qué es lo peor de organizar el partido? Respondenos por mensaje |
 | 2026-12-02 | Guion humor (Notion) | La semana del que organiza el fulbito |
-| 2026-12-04 | Historia | Tu equipo arranca con 1200 (ranking) |
-| 2026-12-04 | Carrusel (TikTok + feed IG/FB) | ¿Sin rival para el finde? (función: desafiar en 3 pasos + contrapropuesta) |
+| 2026-12-10 | Historia | Tu equipo arranca con 1200 (ranking) |
+| 2026-12-10 | Carrusel (TikTok + feed IG/FB) | ¿Sin rival para el finde? (función: desafiar en 3 pasos + contrapropuesta) |
 | 2026-12-07 | Historia | Ya somos 34 equipos (mirá si hay de tu barrio) |
 | 2026-12-07 | Novedades (feed IG/FB) | Nuevos equipos: Martín fierro (Boedo), Merluza FC (Olivos, Vicente López) |
 | 2026-12-08 | Carrusel (TikTok + feed IG/FB) | El rival impuntual ya tiene nota (función: reputación, 1 a 5 estrellas, se ve en la tabla, el sancionado no se venga) · ManyChat RIVAL |
