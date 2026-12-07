@@ -48,3 +48,27 @@ Para la rutina de contenido:
 - Hacer más: piezas con equipos reales y escudos (nuevos equipos, resultado de un partido real). Hay material nuevo: Supernova le ganó a Falta Uno F.C (Supernova 1184 → 1201, Falta Uno 1200 → 1183) y se sumó Los 12 discípulos (Palermo, 3.er equipo del barrio).
 - Hacer menos: humor genérico sin equipos reales ("excusas", listas de tipos de jugador): el último rindió 0,5x y 0 interacciones. Si se hace humor, que nombre una zona o un caso real.
 - Probar: el "Comentá RIVAL" generó la mejor interacción de las de funciones (4 me gusta); repetirlo en una pieza de equipos reales para ver si suma compartidos.
+
+## 2026-12-07 (semana 30 de noviembre al 6 de diciembre; ventana de 4 semanas: 09/11 al 06/12)
+
+**Lo principal: la semana pasada no salió nada en el feed.** Las piezas programadas para la semana (carrusel "Tu equipo se está por desarmar" 01/12, carrusel "¿Sin rival para el finde?" 04/12, historias del 02/12 y 04/12, y los dos carruseles de TikTok) quedaron en Metricool como **borrador** (`draft: true`, estado "Pending") y nunca se publicaron. Solo salió la historia del 30/11 (alcance 44). No hay datos nuevos de contenido para comparar: esas piezas siguen sin medirse.
+- Para la rutina de contenido: al programar, `draft` tiene que ir en `false` y después verificar con getScheduledPosts que diga `draft: false`. Las de esta semana (07/12 en adelante) ya están en `draft: false`.
+- Las dos ideas que no salieron ("señales de que tu equipo se desarma" con "Mandáselo al que organiza" + RIVAL, y "desafiá en 3 pasos" con "Mandáselo al capitán") siguen sin probar: se pueden reusar.
+
+Muestra (4 semanas): Instagram 5 carruseles + 1 reel; TikTok 0 videos registrados en Metricool (12 seguidores, sin cambios desde el 9/11); Facebook sin publicaciones nuevas (venía con alcance 0-1). Ninguna red llega a 15 publicaciones: **la muestra no alcanza para concluir**.
+
+Instagram (mediana de alcance de las 6 piezas: 72):
+- Mejor: "Se suman 6 equipos nuevos / ya son 30" (16/11): alcance 90 (1,25x), 291 vistas, 8 me gusta. Tercera semana seguida como la mejor.
+- 2.º: humor "4 tipos de jugador en todo F5" (17/11): alcance 76 (1,06x), 240 vistas, 3 me gusta.
+- Reel "Se jugó el primer partido" (09/11): alcance 74 (1,03x), 162 vistas, 37,2 % de visualización >3 s, 62,8 % de salteo, 8,4 s promedio.
+- Funciones "¿Y si el rival carga que ganó él?" + RIVAL (24/11): alcance 70 (0,97x), 208 vistas, 4 me gusta.
+- Funciones ELO (20/11): alcance 64 (0,89x), 178 vistas, 1 me gusta.
+- Peor: humor "Las 5 excusas del que falta al partido" (27/11): alcance 61 (0,85x), 183 vistas, 0 me gusta.
+- Compartidos: 0 en las 6. Seguidores atribuidos a publicaciones: 0 en las 6. Ninguna pasó 1,5x.
+- Seguidores IG: 426 → 442 (+16) en una semana **sin feed**: confirma que el crecimiento viene de la actividad de la cuenta (seguir/comentar, RIVAL), no de las publicaciones.
+- Lectura: sigue siendo problema de **gancho/distribución**, no de perfil. Lo único que se despega (apenas) es lo que nombra equipos reales.
+
+Para la rutina de contenido:
+- Hacer más: piezas con equipos reales y escudos, con pedido de compartir a los equipos nombrados (la de bienvenida a Martín fierro y Merluza FC del 07/12 va en esa línea).
+- Hacer menos: humor genérico sin equipos ni zonas (la peor de las 4 semanas).
+- Pendiente de probar: el primer compartido medible ("Mandáselo al capitán"), que quedó sin salir por el borrador.
