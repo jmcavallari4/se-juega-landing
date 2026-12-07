@@ -53,7 +53,7 @@ Para la rutina de contenido:
 
 **Lo principal: la semana pasada no salió nada en el feed.** Las piezas programadas para la semana (carrusel "Tu equipo se está por desarmar" 01/12, carrusel "¿Sin rival para el finde?" 04/12, historias del 02/12 y 04/12, y los dos carruseles de TikTok) quedaron en Metricool como **borrador** (`draft: true`, estado "Pending") y nunca se publicaron. Solo salió la historia del 30/11 (alcance 44). No hay datos nuevos de contenido para comparar: esas piezas siguen sin medirse.
 - Para la rutina de contenido: al programar, `draft` tiene que ir en `false` y después verificar con getScheduledPosts que diga `draft: false`. Las de esta semana (07/12 en adelante) ya están en `draft: false`.
-- Las dos ideas que no salieron ("señales de que tu equipo se desarma" con "Mandáselo al que organiza" + RIVAL, y "desafiá en 3 pasos" con "Mandáselo al capitán") siguen sin probar: se pueden reusar.
+- Juan pidió publicarlas igual: quedaron reprogramadas (sin borrador) para esta semana: "Tu equipo se desarma" el mié 09/12 19:00 (IG/FB sin el pedido de RIVAL, porque ManyChat apunta al carrusel del martes 08/12; y TikTok), historia "arrancás con 1200" el jue 10/12 12:00, "¿Sin rival para el finde?" el jue 10/12 19:00 (IG/FB y TikTok) e historia-pregunta "lo peor de organizar" el sáb 12/12 12:00. No volver a usarlas; medirlas en el reporte del 14/12 (la de "Mandáselo al capitán" es la prueba del primer compartido).
 
 Muestra (4 semanas): Instagram 5 carruseles + 1 reel; TikTok 0 videos registrados en Metricool (12 seguidores, sin cambios desde el 9/11); Facebook sin publicaciones nuevas (venía con alcance 0-1). Ninguna red llega a 15 publicaciones: **la muestra no alcanza para concluir**.
 
@@ -71,4 +71,4 @@ Instagram (mediana de alcance de las 6 piezas: 72):
 Para la rutina de contenido:
 - Hacer más: piezas con equipos reales y escudos, con pedido de compartir a los equipos nombrados (la de bienvenida a Martín fierro y Merluza FC del 07/12 va en esa línea).
 - Hacer menos: humor genérico sin equipos ni zonas (la peor de las 4 semanas).
-- Pendiente de probar: el primer compartido medible ("Mandáselo al capitán"), que quedó sin salir por el borrador.
+- Pendiente de medir: el primer compartido ("Mandáselo al capitán"), que sale el 10/12.
