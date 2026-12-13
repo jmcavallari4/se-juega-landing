@@ -32,6 +32,12 @@ ManyChat activo: RIVAL (desde 2026-11-18; apunta a una sola publicación, la cam
 | 2026-12-09 | Guion humor (Notion) | Cuando alguien dice «el que hace el gol gana» |
 | 2026-12-11 | Historia | El empate suma (ranking) |
 | 2026-12-11 | Carrusel (TikTok + feed IG/FB) | ¿Arquero fijo o rotativo? (debate: fijo, rotativo por tiempo, gol y cambia, el último que llega) |
+| 2026-12-15 | Historia | ¿Ya tenés rival para esta semana? (si no conseguís, te lo conseguimos) |
+| 2026-12-16 | Carrusel (TikTok + feed IG/FB) | ¿El que organiza paga menos? (debate: paga menos, paga igual, no paga nada, se rota el cargo) · ManyChat RIVAL · TikTok a las 21:00 |
+| 2026-12-17 | Historia (pregunta) | ¿Qué día juegan? Respondenos por mensaje |
+| 2026-12-17 | Guion humor (Notion) | Nos anotamos para jugar con equipos de nuestro nivel. El nivel: (autoburla) |
+| 2026-12-19 | Historia | Elegí rival fuerte (los puntos se fijan al aceptar el desafío) |
+| 2026-12-19 | Carrusel (TikTok + feed IG/FB) | ¿Quién manda en tu barrio? (función: tabla por zona, la zona no se cambia; caso real Colegiales 4 equipos, Supernova 1201) |
 
 # Equipos ya presentados en Instagram
 
@@ -41,3 +47,4 @@ Nacional, Fabo FC, Old boys, Team Gonza, Atlético Vineiro, LP12, Correntinos F.
 # Partidos ya publicados
 
 - Los amigos del men vs Supernova (primer partido, ganó Los amigos del men)
+- Supernova vs Falta Uno F.C (ganó Supernova; publicado en el carrusel del 19/12)
