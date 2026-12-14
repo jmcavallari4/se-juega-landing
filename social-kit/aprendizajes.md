@@ -72,3 +72,32 @@ Para la rutina de contenido:
 - Hacer más: piezas con equipos reales y escudos, con pedido de compartir a los equipos nombrados (la de bienvenida a Martín fierro y Merluza FC del 07/12 va en esa línea).
 - Hacer menos: humor genérico sin equipos ni zonas (la peor de las 4 semanas).
 - Pendiente de medir: el primer compartido ("Mandáselo al capitán"), que sale el 10/12.
+
+## 2026-12-14 (semana 7 al 13 de diciembre; ventana de 4 semanas: 16/11 al 13/12)
+
+Contexto: semana sin equipos nuevos (34, igual que el 07/12), sin cuentas nuevas y sin partidos (un desafío creado, vencido). Es la primera semana sin altas desde el 16/11.
+
+Muestra (4 semanas): Instagram 10 carruseles (sin reels), 14 historias; TikTok 3 carruseles de foto publicados (11, 12 y 13/12), Metricool solo tiene datos del primero; Facebook 10 publicaciones. Ninguna red llega a 15 publicaciones: **la muestra no alcanza para concluir**; lo de abajo son señales, no patrones.
+
+Instagram feed (mediana de alcance de los 10 carruseles: 66):
+- Mejor de las 4 semanas, otra vez: "Se suman 6 equipos nuevos / ya son 30" (16/11): alcance 95 (1,44x), 297 vistas, 9 me gusta.
+- Mejor de esta semana: funciones "El rival que llega tarde ya tiene nota" + RIVAL (08/12): alcance 65 (0,98x), 183 vistas, 2 me gusta.
+- Bienvenida a Martín fierro y Merluza FC (07/12): alcance 56 (0,85x), 202 vistas, 3 me gusta.
+- "Tu equipo se está por desarmar" (09/12): alcance 55 (0,83x), 184 vistas, 1 me gusta.
+- "¿Sin rival para el finde?" + "Mandáselo al capitán" (10/12): alcance 31 (0,47x), 94 vistas, 0 me gusta, **0 compartidos**: la prueba del primer compartido no funcionó.
+- Peor de las 4 semanas: debate "¿Arquero fijo o rotativo?" (11/12): alcance 28 (0,42x), 84 vistas, 0 me gusta, 0 comentarios pese a pedir votar.
+- Compartidos: 0 o sin dato en los 10. Seguidores atribuidos a publicaciones: 0 en los 10. Ninguna pasó 1,5x.
+- Señal nueva: con 5 carruseles en 5 días (07 al 11/12) el alcance cayó pieza a pieza (56, 65, 55, 31, 28). Promedio de esta semana 47 contra 79 de las piezas del 16 al 27/11. Puede ser saturación de los mismos ~450 seguidores; no alcanza para afirmarlo.
+- Historias: 5 en la semana, alcance 29 a 37, 0 respuestas (incluida la historia-pregunta del 12/12). Solo las ven los seguidores.
+- Seguidores IG: 442 → 456 (+13 ganados, 2 perdidos; el 13/12 sin dato). Sigue creciendo sin que ninguna publicación sume seguidores: viene de la actividad de la cuenta (seguir/comentar, RIVAL).
+
+TikTok: el carrusel "¿Arquero fijo o rotativo?" (11/12) tuvo 298 vistas y 1 me gusta, contra 28 de alcance en Instagram con el mismo contenido (≈10x). Seguidores: 12, sin cambios. Una sola pieza medida: es una pista, no una conclusión. Las del 12 y 13/12 todavía no tienen datos.
+
+Facebook: 10 publicaciones con alcance 0 (una sola reacción en 4 semanas). No distribuye; no medir contenido ahí.
+
+Lectura: sigue siendo problema de **gancho/distribución**, no de perfil. El feed de Instagram no sale de los seguidores; lo genérico (debate, humor, "mandáselo a") rinde peor que lo que nombra equipos reales.
+
+Para la rutina de contenido:
+- Hacer menos: debates y humor genérico en el feed de Instagram (arquero 0,42x, el peor de las 4 semanas) y pedidos de "mandáselo a…" sin un motivo concreto (0 compartidos). Bajar a 2 o 3 carruseles de feed por semana en vez de 5 seguidos.
+- Hacer más: piezas con equipos reales, zonas y escudos (la de nuevos equipos sigue siendo la única que se despega) y priorizar TikTok, donde el mismo carrusel llegó a 10 veces más gente.
+- Pendiente de medir: los carruseles de TikTok del 12/12 ("5 tipos de jugador") y 13/12 ("¿Está bien que el empate cuente?").
