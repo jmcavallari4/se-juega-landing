@@ -38,10 +38,16 @@ ManyChat activo: RIVAL (desde 2026-11-18; apunta a una sola publicación, la cam
 | 2026-12-17 | Guion humor (Notion) | Nos anotamos para jugar con equipos de nuestro nivel. El nivel: (autoburla) |
 | 2026-12-19 | Historia | Elegí rival fuerte (los puntos se fijan al aceptar el desafío) |
 | 2026-12-19 | Carrusel (TikTok + feed IG/FB) | ¿Quién manda en tu barrio? (función: tabla por zona, la zona no se cambia; caso real Colegiales 4 equipos, Supernova 1201) |
+| 2026-12-21 | Historia | Llegó La capital (nuevo equipo de Liniers; Liniers ya tiene 3 equipos) |
+| 2026-12-22 | Carrusel (TikTok + feed IG/FB) | ¿Perdiste? Pedí la revancha (función: un partido cada 7 días con el mismo rival + balance contra cada rival en el perfil; caso real Supernova) · ManyChat RIVAL |
+| 2026-12-23 | Historia (pregunta) | ¿Juegan entre las fiestas? Respondenos por mensaje |
+| 2026-12-23 | Guion humor (Notion) | Yo yendo al fulbito del 24 «un ratito» |
+| 2026-12-25 | Historia | ¿Ganaste 8 a 0? Vale igual que 1 a 0 (ranking: la diferencia de goles no cuenta) |
+| 2026-12-25 | Carrusel (TikTok + feed IG/FB) | El último fulbito del año (humor/cultura: vienen todos, «tranqui que es de despedida», pan dulce, brindis antes de pagar, «el año que viene en serio») |
 
 # Equipos ya presentados en Instagram
 
-Nacional, Fabo FC, Old boys, Team Gonza, Atlético Vineiro, LP12, Correntinos F.C, Il capo rejunte, Combinada fc, Nolodejan Fc, CAPLA FC, Muchachos FC, LAF, Manzanares Team, Fulbito Colegiales FC, Los amigos del men, La Ranchada 2.0, Inferno FC, Los copos FC, Pisala fc, La Pepe, Villa Celina City, Fútbol Desde Adentro, Supernova, América Resiste, Leon Cancino FC, Zalo Barber FC, Falta Uno F.C, Atlético Medea club Buenos Aires, LA NUEVA de Guernica, Norzayz, Prime fc, Los 12 discipulos, Martín fierro, Merluza FC.
+Nacional, Fabo FC, Old boys, Team Gonza, Atlético Vineiro, LP12, Correntinos F.C, Il capo rejunte, Combinada fc, Nolodejan Fc, CAPLA FC, Muchachos FC, LAF, Manzanares Team, Fulbito Colegiales FC, Los amigos del men, La Ranchada 2.0, Inferno FC, Los copos FC, Pisala fc, La Pepe, Villa Celina City, Fútbol Desde Adentro, Supernova, América Resiste, Leon Cancino FC, Zalo Barber FC, Falta Uno F.C, Atlético Medea club Buenos Aires, LA NUEVA de Guernica, Norzayz, Prime fc, Los 12 discipulos, Martín fierro, Merluza FC, La capital.
 (Revisar también la tabla de Notion "Se Juega · Publicaciones" por si se presentaron otros.)
 
 # Partidos ya publicados
