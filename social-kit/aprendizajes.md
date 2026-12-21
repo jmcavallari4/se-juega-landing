@@ -101,3 +101,33 @@ Para la rutina de contenido:
 - Hacer menos: debates y humor genérico en el feed de Instagram (arquero 0,42x, el peor de las 4 semanas) y pedidos de "mandáselo a…" sin un motivo concreto (0 compartidos). Bajar a 2 o 3 carruseles de feed por semana en vez de 5 seguidos.
 - Hacer más: piezas con equipos reales, zonas y escudos (la de nuevos equipos sigue siendo la única que se despega) y priorizar TikTok, donde el mismo carrusel llegó a 10 veces más gente.
 - Pendiente de medir: los carruseles de TikTok del 12/12 ("5 tipos de jugador") y 13/12 ("¿Está bien que el empate cuente?").
+
+## 2026-12-21 (semana 14 al 20 de diciembre; ventana de 4 semanas: 23/11 al 20/12)
+
+Contexto: 1 equipo nuevo (La capital, Liniers: 35 en total, Liniers llega a 3), 0 partidos nuevos. Desde el 18-20/12 están en pausa (falta la compu de Juan) las rutinas de navegador: Instagram seguir/comentar, Facebook 5 grupos, rival para el jueves y grupos nuevos.
+
+Muestra (4 semanas): Instagram 8 carruseles de feed (esta semana solo 1), 0 reels, 12 historias; TikTok 7 carruseles de foto (11 al 17/12; esta semana 4); Facebook 8 publicaciones. Ninguna red llega a 15: **la muestra no alcanza para concluir**; son señales.
+
+TikTok (mediana de vistas de los 7: 199):
+- Mejor: debate "¿Arquero fijo, rotativo, gol y cambia o el último que llega? Votá 1-4" (11/12): 780 vistas (3,9x), 5 me gusta, 1 comentario. Primer acierto real (>3x) de la cuenta.
+- 2.º: humor "¿Cuál sos vos? 5 tipos de jugador" (12/12): 400 (2,0x). 3.º: humor "excusas del que falta" (15/12): 361 (1,8x), la mejor de esta semana.
+- Funciones rinden menos: "se está por desarmar" (17/12) 199 (1,0x), "¿y si el rival carga que ganó él?" (14/12) 185 (0,93x), "el rival que llega tarde tiene nota" (16/12) 159 (0,80x, la peor de esta semana).
+- Peor de las 4 semanas: "¿Está bien que el empate cuente?" (13/12): 142 (0,71x).
+- Compartidos: 0 en los 7. Seguidores: 12, sin cambios, con ~2.200 vistas en total: en TikTok el problema es de **perfil** (la gente ve y no sigue), no de gancho.
+
+Instagram feed (mediana de alcance de los 8 carruseles: 68,5):
+- Mejor: funciones "¿Y si el rival carga que ganó él?" + RIVAL (24/11): alcance 81 (1,18x), 4 me gusta.
+- Única de esta semana: debate "¿El que organiza paga menos?" + RIVAL (16/12): alcance 58 (0,85x), 189 vistas, 1 me gusta.
+- Peor: "¿Sin rival para el finde?" + "Mandáselo al capitán" (10/12): alcance 50 (0,73x).
+- El alcance del debate del arquero subió de 28 a 55 desde el reporte anterior: las cifras de la semana pasada eran parciales.
+- Compartidos: sin dato en los 8. Seguidores atribuidos: 0 en los 8. Ninguna pasó 1,5x. Sigue siendo **gancho/distribución**: no sale de los seguidores.
+- Historias: 2 en la semana (15 y 17/12), alcance 36 y 24, 0 respuestas.
+- Seguidores IG: 456 → 470 (+14 del 14 al 19/12, 0 perdidos). El 19/12 sumó 0, ya con la rutina de seguir/comentar en pausa: vigilar si el crecimiento se corta.
+
+Facebook: 8 publicaciones, alcance 0 en 7 y 1 en una; 1 seguidor. Sigue sin distribuir.
+
+Para la rutina de contenido:
+- Hacer más en TikTok: debates con opciones numeradas ("votá 1, 2, 3 o 4") y humor de situaciones de F5 (arquero 3,9x, tipos de jugador 2,0x, excusas 1,8x). Probar una segunda parte del arquero o un debate parecido con 4 opciones.
+- Hacer menos en TikTok: carruseles de funciones de la app (0,8 a 1,0x). Si se explica una función, que vaya al final de un debate o humor, no como tema.
+- En el feed de Instagram, lo mismo que antes: lo único que se despega un poco son las piezas con equipos reales o el RIVAL; los "mandáselo a…" siguen en 0.
+- Perfil de TikTok: con 780 vistas no sumó ni un seguidor; revisar bio, link y un video fijado que explique qué es Se Juega.
