@@ -44,6 +44,14 @@ ManyChat activo: RIVAL (desde 2026-11-18; apunta a una sola publicación, la cam
 | 2026-12-23 | Guion humor (Notion) | Yo yendo al fulbito del 24 «un ratito» |
 | 2026-12-25 | Historia | ¿Ganaste 8 a 0? Vale igual que 1 a 0 (ranking: la diferencia de goles no cuenta) |
 | 2026-12-25 | Carrusel (TikTok + feed IG/FB) | El último fulbito del año (humor/cultura: vienen todos, «tranqui que es de despedida», pan dulce, brindis antes de pagar, «el año que viene en serio») |
+| 2027-01-01 | Historia | ¿Primer partido del año? (buscá rival de tu nivel) · la semana 28/12-03/01 se corrió al 1/1 por el límite de Metricool |
+| 2027-01-02 | Historia (pregunta) | ¿La excusa más rara para faltar? Respondenos por mensaje |
+| 2027-01-02 | Carrusel (TikTok + feed IG/FB) | Propósitos de fulbito 2027 (humor: llegar a horario, pagar la cancha el mismo día, pasarla más, volver a correr; votá 1-4) · sin RIVAL |
+| 2026-12-30 | Guion humor (Notion) | Yo volviendo al fulbito después de las fiestas |
+| 2027-01-03 | Historia | Lo que ganás lo pierde tu rival (ranking: no se inventan puntos) |
+| 2027-01-03 | Carrusel (TikTok + feed IG/FB) | ¿Te plantaron? No perdés puntos (función: «No se jugó», 48 h, se cancela sin puntos; disponibilidad + contrapropuesta) · sin RIVAL |
+
+**Nota (27/12):** las 11 piezas programadas del 18 al 25/12 (carruseles «¿Sin rival para el finde?» 18/12, «¿Quién manda en tu barrio?» 19/12, «¿Perdiste? Pedí la revancha» 22/12, «El último fulbito del año» 25/12 y las historias del 19, 21, 23 y 25/12) **no se publicaron**: Metricool las rechazó con "You have reached your Metricool account limit". Las de barrio y revancha son atemporales y se pueden reusar (las imágenes siguen en public/social/).
 
 # Equipos ya presentados en Instagram
 
