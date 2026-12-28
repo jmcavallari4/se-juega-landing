@@ -131,3 +131,30 @@ Para la rutina de contenido:
 - Hacer menos en TikTok: carruseles de funciones de la app (0,8 a 1,0x). Si se explica una función, que vaya al final de un debate o humor, no como tema.
 - En el feed de Instagram, lo mismo que antes: lo único que se despega un poco son las piezas con equipos reales o el RIVAL; los "mandáselo a…" siguen en 0.
 - Perfil de TikTok: con 780 vistas no sumó ni un seguidor; revisar bio, link y un video fijado que explique qué es Se Juega.
+
+## 2026-12-28 (semana 21 al 27 de diciembre; ventana de 4 semanas: 30/11 al 27/12)
+
+Contexto: 0 equipos nuevos (35), 0 partidos nuevos. **No se publicó nada del 18 al 27/12**: Metricool rechazó las piezas con "You have reached your Metricool account limit" (ver nota del 27/12 en usados.md). Lo último publicado es del 17/12. Esta semana no aporta datos de contenido; lo de abajo es la ventana de 4 semanas con las cifras actualizadas.
+
+Muestra (4 semanas): Instagram 6 carruseles de feed (07 al 16/12), 0 reels, 2 historias; TikTok 7 carruseles de foto (11 al 17/12); Facebook 6 publicaciones. Ninguna red llega a 15: **la muestra no alcanza para concluir**.
+
+TikTok (mediana de vistas de los 7: 335, sube porque las piezas siguieron sumando vistas):
+- Mejor: debate "¿Arquero fijo, rotativo…? Votá 1-4" (11/12): 781 vistas (2,3x con la mediana nueva; era 3,9x con la del 21/12), 5 me gusta, 1 comentario.
+- 2.º y 3.º: humor "¿Cuál sos vos? 5 tipos de jugador" (12/12) 404 (1,2x); humor "excusas del que falta" (15/12) 361 (1,1x).
+- "4 señales de que tu equipo se está por desarmar" (17/12) subió de 199 a 335 (1,0x): una pieza de funciones que siguió rindiendo con el tiempo.
+- Peor: "¿Está bien que el empate cuente?" (13/12): 144 (0,43x). También flojas: "el rival que llega tarde tiene nota" 161 (0,48x) y "¿y si el rival carga que ganó él?" 185 (0,55x).
+- Compartidos: 0 en los 7. Seguidores TikTok: 12 → 13 (+1) con ~2.400 vistas acumuladas: sigue siendo problema de **perfil** (ven y no siguen).
+
+Instagram feed (mediana de alcance de los 6: 65):
+- Mejor: "Tu equipo se está por desarmar" (09/12): alcance 76 (1,17x), 238 vistas, 1 guardado. Casi igual: "El rival que llega tarde ya tiene nota" + RIVAL (08/12): 75 (1,15x), 2 me gusta.
+- Peor: "¿Sin rival para el finde?" + "Mandáselo al capitán" (10/12): 52 (0,80x). Debate arquero (11/12): 58 (0,89x).
+- Compartidos 0 o sin dato, seguidores atribuidos 0 en los 6. Ninguna pasó 1,5x: **gancho/distribución**, no sale de los seguidores.
+- Seguidores IG: 470 el 20/12 y 470 el 27/12 (en la semana +1/−1). Primera semana sin crecimiento, coincide con las rutinas de seguir/comentar en pausa desde el 18/12 y sin publicaciones: refuerza que el crecimiento venía de la actividad de la cuenta, no del contenido.
+
+Facebook: 6 publicaciones, alcance 0 en las 6, 0 reacciones. No distribuye.
+
+Para la rutina de contenido:
+- Lo primero: **no programar más de lo que entra en el límite de Metricool**. Sacar Facebook de las piezas (alcance 0 en todas) libera un tercio del cupo para Instagram y TikTok. Antes de programar, verificar con getScheduledPosts que ninguna pieza quede en ERROR.
+- Las piezas que no salieron ("¿Quién manda en tu barrio?", "¿Perdiste? Pedí la revancha") se pueden reusar: la de barrio usa equipos reales, que es lo único que se despega un poco en Instagram.
+- En TikTok seguir con debates numerados ("votá 1-4") y humor de situaciones de F5; los carruseles cuyo tema es una regla o función de la app quedan 0,4 a 0,6x, salvo "se está por desarmar" (lista de señales, 1,0x).
+- Pendiente: perfil de TikTok (bio, link, video fijado). Con 2.400 vistas sumó 1 seguidor.
